@@ -1,0 +1,16 @@
+# Environment & Secrets
+.env
+*.key
+
+# OS junk
+.DS_Store
+Thumbs.db
+
+# Python / Automation
+__pycache__/
+.venv/
+*.pyc
+
+# Temporary files
+*.tmp
+*.bak
